@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="15" alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.notificaciones.controller.NotificacionController">
+
+    <Label text="Sistema de Notificaciones"/>
+
+    <TextField fx:id="mensajeField" promptText="Escribe un mensaje"/>
+    <TextField fx:id="correoField" promptText="Correo destino"/>
+
+    <ComboBox fx:id="tipoCombo"/>
+
+    <Button text="Enviar" onAction="#enviarNotificacion"/>
+
+    <Label fx:id="resultadoLabel"/>
+
+    <ListView fx:id="historialList" prefHeight="150"/>
+
+</VBox>
